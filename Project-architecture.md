@@ -1,4 +1,4 @@
-# Microblog project uses hexagonal architecture. Below is a diagram of the project.
+Microblog project uses hexagonal architecture. Below is a diagram of the project.
 
 ```
 microblog
