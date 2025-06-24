@@ -34,9 +34,9 @@ microblog
           |     |     |_ tweet.go
           |     |     |_ user.go
           |     |_ service
-          |            |_ followed.go
-          |            |_ tweet.go
-          |            |_ user.go
+          |           |_ followed.go
+          |           |_ tweet.go
+          |           |_ user.go
           |_ service
                  |_ followed.go
                  |_ tweet.go
