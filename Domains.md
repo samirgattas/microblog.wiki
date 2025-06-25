@@ -2,7 +2,7 @@ This project has 3 entities: user, followed and tweet.
 
 # User
 
-*User* is an entity that stores information about created users. This can be created and requested, and it allows other entities to exist.
+*User* is an entity that stores information about created users. It can be created and requested, and it allows for the existence of other entities.
 
 # Followed
 
@@ -10,4 +10,4 @@ This project has 3 entities: user, followed and tweet.
 
 # Tweet
 
-*Tweet* is an entity related to users. It allows the users to create post in Microblog what the other users can see in its timeline.
+*Tweet* is a user related entity. It allows users to create Microblog posts what other users can view on their timeline.
